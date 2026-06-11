@@ -1,0 +1,6 @@
+{
+  "name": "SketchPad",
+  "description": "A minimal, clean, and responsive Android drawing application built using Jetpack Compose Canvas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
